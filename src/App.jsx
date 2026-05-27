@@ -1,10 +1,10 @@
 import React from "react";
-import login from "./login";
+import login from "./components/login";
 
 function App() {
   return (
     <div>
-      <login />
+      <Login />
     </div>
   );
 }
